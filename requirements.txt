@@ -1,0 +1,34 @@
+# AI Literature Review Agent Workshop Dependencies
+# SNU AI Psychology - February 2026
+
+# LLM APIs
+google-generativeai>=0.8.0
+openai>=1.0.0
+
+# Environment & Config
+python-dotenv>=1.0.0
+
+# Academic APIs (Notebook 1, 2)
+requests>=2.31.0
+arxiv>=2.0.0
+paperscraper>=0.2.0
+
+# Data Processing
+pandas>=2.0.0
+
+# File Processing (PDF, Word)
+PyPDF2>=3.0.0
+python-docx>=1.0.0
+pdfplumber>=0.10.0
+pymupdf>=1.23.0
+
+# Embeddings & SPECTER2 (Notebook 2)
+torch>=2.0.0
+transformers>=4.30.0
+adapters>=0.2.0
+
+# LangGraph Agent (Notebook 3)
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-google-genai>=2.0.0

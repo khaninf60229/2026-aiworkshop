@@ -1,0 +1,25 @@
+{
+  "step": 2,
+  "name": "preprocess",
+  "notebook": "02_preprocessing.ipynb",
+  "description": "전처리 - QC, Big Five, Ideology, Honesty-Humility 점수 계산",
+  "qc": {
+    "excluded_low_response": 1,
+    "excluded_straightlining": 32,
+    "total_excluded": 32,
+    "valid_n": 23647
+  },
+  "output_file": "data/processed/sapa_scores.csv",
+  "n_rows_saved": 23647,
+  "scale_stats": [
+    {"scale": "NEO_O", "N": 23399, "Mean": 4.3081, "SD": 0.8267},
+    {"scale": "NEO_C", "N": 23417, "Mean": 4.2334, "SD": 0.8550},
+    {"scale": "NEO_E", "N": 23357, "Mean": 3.8681, "SD": 0.9222},
+    {"scale": "NEO_A", "N": 23437, "Mean": 4.2251, "SD": 0.8155},
+    {"scale": "NEO_N", "N": 23371, "Mean": 3.3548, "SD": 0.9792},
+    {"scale": "Ideology", "N": 11825, "Mean": 0.0, "SD": 0.9789},
+    {"scale": "Honesty_Humility", "N": 12828, "Mean": 0.0, "SD": 0.7374}
+  ],
+  "scale_columns": ["NEO_O", "NEO_C", "NEO_E", "NEO_A", "NEO_N", "Ideology", "Honesty_Humility"],
+  "has_state_column": true
+}

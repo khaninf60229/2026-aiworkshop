@@ -1,0 +1,38 @@
+{
+  "step": 4,
+  "name": "state_analysis",
+  "notebook": "04_state_analysis.ipynb",
+  "description": "State별 Critical Ratios 분석",
+  "data_prep": {
+    "n_original": 23647,
+    "n_after_exclude_other": 7308,
+    "n_states": 9,
+    "valid_states": ["California", "Florida", "Illinois", "Michigan", "New York", "Pennsylvania", "Texas", "Virginia", "Washington"]
+  },
+  "state_n": {
+    "California": 1713,
+    "Michigan": 860,
+    "Illinois": 820,
+    "Texas": 711,
+    "Pennsylvania": 700,
+    "Florida": 696,
+    "New York": 684,
+    "Washington": 599,
+    "Virginia": 525
+  },
+  "total_n": 7308,
+  "grand_means": {
+    "NEO_O": 4.2754,
+    "NEO_C": 4.2943,
+    "NEO_E": 3.9533,
+    "NEO_A": 4.2902,
+    "NEO_N": 3.3212,
+    "Ideology": 0.087,
+    "Honesty_Humility": 0.0672
+  },
+  "scale_columns": ["NEO_O", "NEO_C", "NEO_E", "NEO_A", "NEO_N", "Ideology", "Honesty_Humility"],
+  "significant_findings": [],
+  "figure": "reports/figures/state_critical_ratios_heatmap.png",
+  "cr_threshold": 3.0,
+  "note": "유의미한 특징(|CR|>3)은 노트북 섹션 5 실행 후 capture-results로 다시 저장하면 채워집니다."
+}

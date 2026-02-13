@@ -1,0 +1,38 @@
+{
+  "step": 1,
+  "name": "scan",
+  "notebook": "01_data_scan.ipynb",
+  "description": "데이터 스캔 (Data Scan) - SAPA 데이터 구조 파악",
+  "data_load": {
+    "data_shape": [23679, 719],
+    "n_respondents": 23679,
+    "n_variables": 719,
+    "key_shape": [696, 131],
+    "n_items": 696,
+    "n_scales": 131
+  },
+  "variable_breakdown": {
+    "demo_cols_count": 22,
+    "item_cols_count": 696,
+    "demo_cols": ["gender", "relstatus", "age", "marstatus", "height", "BMI", "weight", "exer", "smoke", "country", "state", "ethnic", "education", "jobstatus", "occPrestige", "occIncomeEst", "p1edu", "p1occPrestige", "p1occIncomeEst", "p2edu", "p2occPrestige", "p2occIncomeEst"]
+  },
+  "planned_missingness": {
+    "item_missing_rate_pct": 87.6,
+    "item_missing_rate_note": "정상 (planned missingness 설계)",
+    "responses_per_person_mean": 86,
+    "responses_per_person_min": 0,
+    "responses_per_person_max": 311
+  },
+  "scoring_key": {
+    "main_scales": {
+      "NEO_Big_Five": ["NEO_A", "NEO_C", "NEO_E", "NEO_O", "NEO_N"],
+      "HEXACO": ["HEXACO_A", "HEXACO_C", "HEXACO_X", "HEXACO_O", "HEXACO_E", "HEXACO_H"]
+    },
+    "NEO_E_example": {
+      "n_items": 60,
+      "n_reverse_items": 25,
+      "reverse_items": ["q_140", "q_175", "q_200", "q_313", "q_314", "q_576", "q_684", "q_690", "q_1114", "q_1151", "q_1180", "q_1196", "q_1280", "q_1281", "q_1329", "q_1330", "q_1480", "q_1531", "q_1567", "q_1600", "q_1666", "q_1685", "q_1913", "q_1923", "q_2017"]
+    }
+  },
+  "sample_demo_columns": ["RID", "gender", "age", "education", "state"]
+}

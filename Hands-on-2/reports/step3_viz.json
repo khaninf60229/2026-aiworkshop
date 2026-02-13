@@ -1,0 +1,27 @@
+{
+  "step": 3,
+  "name": "viz",
+  "notebook": "03_visualization.ipynb",
+  "description": "시각화 - 상관행렬, Big Five·Ideology·H-H 분포",
+  "data_source": "data/processed/sapa_scores.csv",
+  "n_rows": 23647,
+  "scale_columns": ["NEO_O", "NEO_C", "NEO_E", "NEO_A", "NEO_N", "Ideology", "Honesty_Humility"],
+  "figures": [
+    "reports/figures/correlation_matrix.png",
+    "reports/figures/big_five_distributions.png",
+    "reports/figures/ideology_hh_distributions.png"
+  ],
+  "correlation_matrix": {
+    "NEO_O": {"NEO_O": 1.0, "NEO_C": 0.008, "NEO_E": 0.099, "NEO_A": 0.071, "NEO_N": -0.046, "Ideology": -0.573, "Honesty_Humility": 0.03},
+    "NEO_C": {"NEO_O": 0.008, "NEO_C": 1.0, "NEO_E": 0.121, "NEO_A": 0.194, "NEO_N": -0.232, "Ideology": 0.174, "Honesty_Humility": 0.266},
+    "NEO_E": {"NEO_O": 0.099, "NEO_C": 0.121, "NEO_E": 1.0, "NEO_A": 0.067, "NEO_N": -0.238, "Ideology": 0.056, "Honesty_Humility": -0.038},
+    "NEO_A": {"NEO_O": 0.071, "NEO_C": 0.194, "NEO_E": 0.067, "NEO_A": 1.0, "NEO_N": -0.085, "Ideology": 0.052, "Honesty_Humility": 0.791},
+    "NEO_N": {"NEO_O": -0.046, "NEO_C": -0.232, "NEO_E": -0.238, "NEO_A": -0.085, "NEO_N": 1.0, "Ideology": -0.048, "Honesty_Humility": -0.118},
+    "Ideology": {"NEO_O": -0.573, "NEO_C": 0.174, "NEO_E": 0.056, "NEO_A": 0.052, "NEO_N": -0.048, "Ideology": 1.0, "Honesty_Humility": 0.098},
+    "Honesty_Humility": {"NEO_O": 0.03, "NEO_C": 0.266, "NEO_E": -0.038, "NEO_A": 0.791, "NEO_N": -0.118, "Ideology": 0.098, "Honesty_Humility": 1.0}
+  },
+  "key_correlations": [
+    {"pair": "Ideology–NEO_O", "r": -0.573, "note": "보수일수록 개방성 낮음"},
+    {"pair": "Honesty_Humility–NEO_A", "r": 0.791, "note": "정직-겸손과 우호성 높은 상관"}
+  ]
+}

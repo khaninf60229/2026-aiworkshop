@@ -1,0 +1,7 @@
+{
+  "current_step": "done",
+  "pipeline": ["scan", "preprocess", "viz", "state_analysis", "done"],
+  "completed_steps": ["scan", "preprocess", "viz", "state_analysis"],
+  "last_updated_step": 4,
+  "last_step_file": "step4_state_analysis.json"
+}
